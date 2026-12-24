@@ -1,0 +1,29 @@
+{
+  "name": "welcome-to-verville",
+  "version": "0.1.0",
+  "description": "Official interactive website for Welcome to Verville",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lnterry6-max/Welcome-To-Verville.git"
+  },
+  "keywords": [],
+  "author": "Landon Terry",
+  "license": "UNLICENSED",
+  "type": "module",
+  "private": true,
+  "bugs": {
+    "url": "https://github.com/lnterry6-max/Welcome-To-Verville/issues"
+  },
+  "homepage": "https://github.com/lnterry6-max/Welcome-To-Verville#readme",
+  "devDependencies": {
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  }
+}
